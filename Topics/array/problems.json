@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-02T12:20:46.846Z",
+  "updatedAt": "2026-12-02T12:20:51.471Z",
   "problems": [
     {
       "frontendId": "1",
@@ -423,7 +423,7 @@
           "filename": "0121-best-time-to-buy-and-sell-stock.java",
           "path": "0121-best-time-to-buy-and-sell-stock/0121-best-time-to-buy-and-sell-stock.java",
           "sha": "1e20d75a43b35ec52983d6f745778c75f3c608b2",
-          "lastSyncedAt": "2026-12-02T11:54:23.537Z"
+          "lastSyncedAt": "2026-12-02T12:20:51.471Z"
         }
       ]
     },
