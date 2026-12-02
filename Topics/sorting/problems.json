@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "sorting",
+    "name": "Sorting",
+    "tagId": "61049"
+  },
+  "updatedAt": "2026-12-02T11:38:57.475Z",
+  "problems": [
+    {
+      "frontendId": "147",
+      "title": "Insertion Sort List",
+      "slug": "insertion-sort-list",
+      "problemName": "0147-insertion-sort-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/insertion-sort-list/",
+      "folderPath": "0147-insertion-sort-list/",
+      "readmePath": "0147-insertion-sort-list/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0147-insertion-sort-list.java",
+          "path": "0147-insertion-sort-list/0147-insertion-sort-list.java",
+          "sha": "1c5df6201bed24181870d654debd17a1a33e1ea7",
+          "lastSyncedAt": "2026-12-02T11:38:57.475Z"
+        }
+      ]
+    }
+  ]
+}
