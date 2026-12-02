@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-02T12:46:16.201Z",
+  "updatedAt": "2026-12-02T12:46:28.488Z",
   "problems": [
     {
       "frontendId": "3",
@@ -143,7 +143,7 @@
           "filename": "0290-word-pattern.java",
           "path": "0290-word-pattern/0290-word-pattern.java",
           "sha": "d7a62858a43dad7ce69505ae7a20c02f8b9b34cc",
-          "lastSyncedAt": "2026-12-02T12:18:56.554Z"
+          "lastSyncedAt": "2026-12-02T12:46:28.488Z"
         }
       ]
     },
