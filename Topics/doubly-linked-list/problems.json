@@ -5,7 +5,7 @@
     "name": "Doubly-Linked List",
     "tagId": "61058"
   },
-  "updatedAt": "2026-12-02T11:38:45.487Z",
+  "updatedAt": "2026-12-02T11:45:33.164Z",
   "problems": [
     {
       "frontendId": "430",
@@ -24,6 +24,26 @@
           "path": "0430-flatten-a-multilevel-doubly-linked-list/0430-flatten-a-multilevel-doubly-linked-list.java",
           "sha": "7cb1c732796e8f5c3ff77933904f1a9f30a5bc6a",
           "lastSyncedAt": "2026-12-02T11:38:45.487Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1472",
+      "title": "Design Browser History",
+      "slug": "design-browser-history",
+      "problemName": "1472-design-browser-history",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/design-browser-history/",
+      "folderPath": "1472-design-browser-history/",
+      "readmePath": "1472-design-browser-history/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1472-design-browser-history.java",
+          "path": "1472-design-browser-history/1472-design-browser-history.java",
+          "sha": "1938d49655135cf28f189a696954108fbfa25d70",
+          "lastSyncedAt": "2026-12-02T11:45:33.164Z"
         }
       ]
     }
