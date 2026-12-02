@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-02T13:39:03.261Z",
+  "updatedAt": "2026-12-02T13:39:40.522Z",
   "problems": [
     {
       "frontendId": "3",
@@ -243,7 +243,7 @@
           "filename": "1358-number-of-substrings-containing-all-three-characters.java",
           "path": "1358-number-of-substrings-containing-all-three-characters/1358-number-of-substrings-containing-all-three-characters.java",
           "sha": "42cd9350008ab7100d0b61fad2a6f36eb7d5a1f7",
-          "lastSyncedAt": "2026-12-02T12:45:53.136Z"
+          "lastSyncedAt": "2026-12-02T13:39:40.522Z"
         }
       ]
     }
