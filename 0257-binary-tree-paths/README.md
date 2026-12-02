@@ -1,4 +1,4 @@
-<h2><a href="https://leetcode.com/problems/binary-tree-paths/">257. Binary Tree Paths</a></h2><h3>Easy</h3><hr><p>You are given the <code>root</code> of a binary tree.</p>
+<h2><a href="https://leetcode.com/problems/binary-tree-paths">257. Binary Tree Paths</a></h2><h3>Easy</h3><hr><p>You are given the <code>root</code> of a binary tree.</p>
 
 <p>Return all <strong>root-to-leaf</strong> paths<em> </em>in <strong>any order</strong>.</p>
 
