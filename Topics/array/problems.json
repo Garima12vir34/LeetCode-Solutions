@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-02T12:39:14.285Z",
+  "updatedAt": "2026-12-02T12:39:20.282Z",
   "problems": [
     {
       "frontendId": "1",
@@ -603,7 +603,7 @@
           "filename": "0410-split-array-largest-sum.java",
           "path": "0410-split-array-largest-sum/0410-split-array-largest-sum.java",
           "sha": "8204c05ea3e5483cbbcb5dec58fbea48f36546aa",
-          "lastSyncedAt": "2026-12-02T12:11:41.872Z"
+          "lastSyncedAt": "2026-12-02T12:39:20.282Z"
         }
       ]
     },
