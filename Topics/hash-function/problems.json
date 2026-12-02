@@ -5,7 +5,7 @@
     "name": "Hash Function",
     "tagId": "61065"
   },
-  "updatedAt": "2026-12-02T11:45:49.330Z",
+  "updatedAt": "2026-12-02T12:15:05.630Z",
   "problems": [
     {
       "frontendId": "705",
@@ -23,7 +23,7 @@
           "filename": "0705-design-hashset.java",
           "path": "0705-design-hashset/0705-design-hashset.java",
           "sha": "bd9a4d3e8e3662c981caf2bce7a7630080593d96",
-          "lastSyncedAt": "2026-12-02T11:45:49.330Z"
+          "lastSyncedAt": "2026-12-02T12:15:05.630Z"
         }
       ]
     }
