@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-02T11:43:36.904Z",
+  "updatedAt": "2026-12-02T11:43:45.908Z",
   "problems": [
     {
       "frontendId": "4",
@@ -324,6 +324,26 @@
           "path": "0875-koko-eating-bananas/0875-koko-eating-bananas.java",
           "sha": "b1c133070bde720d9cc275a0b8e1cf3269667b4f",
           "lastSyncedAt": "2026-12-02T11:41:38.944Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "907",
+      "title": "Sum of Subarray Minimums",
+      "slug": "sum-of-subarray-minimums",
+      "problemName": "0907-sum-of-subarray-minimums",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-subarray-minimums/",
+      "folderPath": "0907-sum-of-subarray-minimums/",
+      "readmePath": "0907-sum-of-subarray-minimums/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0907-sum-of-subarray-minimums.java",
+          "path": "0907-sum-of-subarray-minimums/0907-sum-of-subarray-minimums.java",
+          "sha": "5c8df19098c99e8c5ee7bbc441150a4b3c0f7b9d",
+          "lastSyncedAt": "2026-12-02T11:43:45.908Z"
         }
       ]
     },
