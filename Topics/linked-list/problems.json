@@ -5,8 +5,28 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-02T11:45:49.330Z",
+  "updatedAt": "2026-12-02T11:46:05.124Z",
   "problems": [
+    {
+      "frontendId": "138",
+      "title": "Copy List with Random Pointer",
+      "slug": "copy-list-with-random-pointer",
+      "problemName": "0138-copy-list-with-random-pointer",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/copy-list-with-random-pointer/",
+      "folderPath": "0138-copy-list-with-random-pointer/",
+      "readmePath": "0138-copy-list-with-random-pointer/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0138-copy-list-with-random-pointer.java",
+          "path": "0138-copy-list-with-random-pointer/0138-copy-list-with-random-pointer.java",
+          "sha": "b1a619d479ecb591ad2fc68d8c0bc8119fadfeb1",
+          "lastSyncedAt": "2026-12-02T11:46:05.124Z"
+        }
+      ]
+    },
     {
       "frontendId": "147",
       "title": "Insertion Sort List",
