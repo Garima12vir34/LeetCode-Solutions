@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-02T12:16:08.198Z",
+  "updatedAt": "2026-12-02T12:17:47.842Z",
   "problems": [
     {
       "frontendId": "1",
@@ -83,7 +83,7 @@
           "filename": "0076-minimum-window-substring.java",
           "path": "0076-minimum-window-substring/0076-minimum-window-substring.java",
           "sha": "e73be051acd0a3f22bed8ee185a9fcc7e7319672",
-          "lastSyncedAt": "2026-12-02T11:49:53.811Z"
+          "lastSyncedAt": "2026-12-02T12:17:47.842Z"
         }
       ]
     },
