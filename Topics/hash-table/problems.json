@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-02T11:50:17.138Z",
+  "updatedAt": "2026-12-02T11:50:29.633Z",
   "problems": [
     {
       "frontendId": "76",
@@ -144,6 +144,26 @@
           "path": "0705-design-hashset/0705-design-hashset.java",
           "sha": "bd9a4d3e8e3662c981caf2bce7a7630080593d96",
           "lastSyncedAt": "2026-12-02T11:45:49.330Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "930",
+      "title": "Binary Subarrays With Sum",
+      "slug": "binary-subarrays-with-sum",
+      "problemName": "0930-binary-subarrays-with-sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-subarrays-with-sum/",
+      "folderPath": "0930-binary-subarrays-with-sum/",
+      "readmePath": "0930-binary-subarrays-with-sum/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0930-binary-subarrays-with-sum.java",
+          "path": "0930-binary-subarrays-with-sum/0930-binary-subarrays-with-sum.java",
+          "sha": "aca38d459c64ab0e4288892d7dd11f5c82ab3471",
+          "lastSyncedAt": "2026-12-02T11:50:29.633Z"
         }
       ]
     },
