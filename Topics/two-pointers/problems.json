@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-02T12:17:36.080Z",
+  "updatedAt": "2026-12-02T12:19:26.837Z",
   "problems": [
     {
       "frontendId": "11",
@@ -303,7 +303,7 @@
           "filename": "0977-squares-of-a-sorted-array.java",
           "path": "0977-squares-of-a-sorted-array/0977-squares-of-a-sorted-array.java",
           "sha": "b9258e757088acc8caffa762202f5b9b68c71c69",
-          "lastSyncedAt": "2026-12-02T11:52:10.696Z"
+          "lastSyncedAt": "2026-12-02T12:19:26.837Z"
         }
       ]
     },
