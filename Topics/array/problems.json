@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-02T11:43:26.168Z",
+  "updatedAt": "2026-12-02T11:43:36.904Z",
   "problems": [
     {
       "frontendId": "4",
@@ -424,6 +424,26 @@
           "path": "1552-magnetic-force-between-two-balls/1552-magnetic-force-between-two-balls.java",
           "sha": "86fa7da0600fb96deb4974c1bb104a39ee7ce0a0",
           "lastSyncedAt": "2026-12-02T11:41:10.472Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2104",
+      "title": "Sum of Subarray Ranges",
+      "slug": "sum-of-subarray-ranges",
+      "problemName": "2104-sum-of-subarray-ranges",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-subarray-ranges/",
+      "folderPath": "2104-sum-of-subarray-ranges/",
+      "readmePath": "2104-sum-of-subarray-ranges/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2104-sum-of-subarray-ranges.java",
+          "path": "2104-sum-of-subarray-ranges/2104-sum-of-subarray-ranges.java",
+          "sha": "b831e25d8fd5e38f192fe7515f1cda2c8886bef9",
+          "lastSyncedAt": "2026-12-02T11:43:36.904Z"
         }
       ]
     },
