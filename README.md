@@ -97,3 +97,27 @@
 | [Two Pointers](Topics/two-pointers/) | 16 |
 | [Union-Find](Topics/union-find/) | 1 |
 <!---LeetHub Summary End-->
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## String
+|  |
+| ------- |
+| [0257-binary-tree-paths](https://github.com/Garima12vir34/LeetCode-Solutions/tree/master/0257-binary-tree-paths) |
+## Backtracking
+|  |
+| ------- |
+| [0257-binary-tree-paths](https://github.com/Garima12vir34/LeetCode-Solutions/tree/master/0257-binary-tree-paths) |
+## Tree
+|  |
+| ------- |
+| [0257-binary-tree-paths](https://github.com/Garima12vir34/LeetCode-Solutions/tree/master/0257-binary-tree-paths) |
+## Depth-First Search
+|  |
+| ------- |
+| [0257-binary-tree-paths](https://github.com/Garima12vir34/LeetCode-Solutions/tree/master/0257-binary-tree-paths) |
+## Binary Tree
+|  |
+| ------- |
+| [0257-binary-tree-paths](https://github.com/Garima12vir34/LeetCode-Solutions/tree/master/0257-binary-tree-paths) |
+<!---LeetCode Topics End-->
