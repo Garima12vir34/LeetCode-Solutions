@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-12-02T12:39:14.285Z",
+  "updatedAt": "2026-12-02T12:42:54.962Z",
   "problems": [
     {
       "frontendId": "4",
@@ -43,7 +43,7 @@
           "filename": "0023-merge-k-sorted-lists.java",
           "path": "0023-merge-k-sorted-lists/0023-merge-k-sorted-lists.java",
           "sha": "41772c096166e02949829ce4fa529f54cd1598f0",
-          "lastSyncedAt": "2026-12-02T12:15:22.000Z"
+          "lastSyncedAt": "2026-12-02T12:42:54.962Z"
         }
       ]
     },
