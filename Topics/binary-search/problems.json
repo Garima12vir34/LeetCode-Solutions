@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-02T11:40:55.826Z",
+  "updatedAt": "2026-12-02T11:41:10.472Z",
   "problems": [
     {
       "frontendId": "4",
@@ -84,6 +84,26 @@
           "path": "0410-split-array-largest-sum/0410-split-array-largest-sum.java",
           "sha": "8204c05ea3e5483cbbcb5dec58fbea48f36546aa",
           "lastSyncedAt": "2026-12-02T11:40:55.826Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1552",
+      "title": "Magnetic Force Between Two Balls",
+      "slug": "magnetic-force-between-two-balls",
+      "problemName": "1552-magnetic-force-between-two-balls",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/magnetic-force-between-two-balls/",
+      "folderPath": "1552-magnetic-force-between-two-balls/",
+      "readmePath": "1552-magnetic-force-between-two-balls/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1552-magnetic-force-between-two-balls.java",
+          "path": "1552-magnetic-force-between-two-balls/1552-magnetic-force-between-two-balls.java",
+          "sha": "86fa7da0600fb96deb4974c1bb104a39ee7ce0a0",
+          "lastSyncedAt": "2026-12-02T11:41:10.472Z"
         }
       ]
     }
