@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-02T11:40:55.826Z",
+  "updatedAt": "2026-12-02T11:43:45.908Z",
   "problems": [
     {
       "frontendId": "124",
@@ -44,6 +44,26 @@
           "path": "0410-split-array-largest-sum/0410-split-array-largest-sum.java",
           "sha": "8204c05ea3e5483cbbcb5dec58fbea48f36546aa",
           "lastSyncedAt": "2026-12-02T11:40:55.826Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "907",
+      "title": "Sum of Subarray Minimums",
+      "slug": "sum-of-subarray-minimums",
+      "problemName": "0907-sum-of-subarray-minimums",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-subarray-minimums/",
+      "folderPath": "0907-sum-of-subarray-minimums/",
+      "readmePath": "0907-sum-of-subarray-minimums/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0907-sum-of-subarray-minimums.java",
+          "path": "0907-sum-of-subarray-minimums/0907-sum-of-subarray-minimums.java",
+          "sha": "5c8df19098c99e8c5ee7bbc441150a4b3c0f7b9d",
+          "lastSyncedAt": "2026-12-02T11:43:45.908Z"
         }
       ]
     }
