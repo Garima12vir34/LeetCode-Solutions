@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-02T13:41:45.550Z",
+  "updatedAt": "2026-12-02T13:41:51.912Z",
   "problems": [
     {
       "frontendId": "1",
@@ -403,7 +403,7 @@
           "filename": "0697-degree-of-an-array.java",
           "path": "0697-degree-of-an-array/0697-degree-of-an-array.java",
           "sha": "8eb64da9d844ad67f34abc14ce9c66f3c6ca398f",
-          "lastSyncedAt": "2026-12-02T12:47:51.724Z"
+          "lastSyncedAt": "2026-12-02T13:41:51.912Z"
         }
       ]
     },
