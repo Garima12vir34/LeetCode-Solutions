@@ -5,7 +5,7 @@
     "name": "Design",
     "tagId": "25"
   },
-  "updatedAt": "2026-12-02T11:45:13.592Z",
+  "updatedAt": "2026-12-02T11:45:24.633Z",
   "problems": [
     {
       "frontendId": "155",
@@ -44,6 +44,26 @@
           "path": "0225-implement-stack-using-queues/0225-implement-stack-using-queues.java",
           "sha": "fa426177b6c6acfcd7dcc43a79dc692af6d4abc8",
           "lastSyncedAt": "2026-12-02T11:45:13.592Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "232",
+      "title": "Implement Queue using Stacks",
+      "slug": "implement-queue-using-stacks",
+      "problemName": "0232-implement-queue-using-stacks",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/implement-queue-using-stacks/",
+      "folderPath": "0232-implement-queue-using-stacks/",
+      "readmePath": "0232-implement-queue-using-stacks/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0232-implement-queue-using-stacks.java",
+          "path": "0232-implement-queue-using-stacks/0232-implement-queue-using-stacks.java",
+          "sha": "21a9a27c9f700e0c5e07809be4d7267ff28ed10f",
+          "lastSyncedAt": "2026-12-02T11:45:24.633Z"
         }
       ]
     },
