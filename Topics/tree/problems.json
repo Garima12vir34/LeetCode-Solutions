@@ -5,7 +5,7 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-02T12:50:33.675Z",
+  "updatedAt": "2026-12-02T12:50:45.899Z",
   "problems": [
     {
       "frontendId": "94",
@@ -83,7 +83,7 @@
           "filename": "0102-binary-tree-level-order-traversal.java",
           "path": "0102-binary-tree-level-order-traversal/0102-binary-tree-level-order-traversal.java",
           "sha": "03f9da41364334fd071ddc7b471cdc510aef9b41",
-          "lastSyncedAt": "2026-12-02T12:23:06.005Z"
+          "lastSyncedAt": "2026-12-02T12:50:45.899Z"
         }
       ]
     },
