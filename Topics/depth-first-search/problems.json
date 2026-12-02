@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-02T11:38:10.694Z",
+  "updatedAt": "2026-12-02T11:38:45.487Z",
   "problems": [
     {
       "frontendId": "199",
@@ -24,6 +24,26 @@
           "path": "0199-binary-tree-right-side-view/0199-binary-tree-right-side-view.java",
           "sha": "8fc49f49afaab783cd88ee2434a1bacc413f57f7",
           "lastSyncedAt": "2026-12-02T11:38:10.694Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "430",
+      "title": "Flatten a Multilevel Doubly Linked List",
+      "slug": "flatten-a-multilevel-doubly-linked-list",
+      "problemName": "0430-flatten-a-multilevel-doubly-linked-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/flatten-a-multilevel-doubly-linked-list/",
+      "folderPath": "0430-flatten-a-multilevel-doubly-linked-list/",
+      "readmePath": "0430-flatten-a-multilevel-doubly-linked-list/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0430-flatten-a-multilevel-doubly-linked-list.java",
+          "path": "0430-flatten-a-multilevel-doubly-linked-list/0430-flatten-a-multilevel-doubly-linked-list.java",
+          "sha": "7cb1c732796e8f5c3ff77933904f1a9f30a5bc6a",
+          "lastSyncedAt": "2026-12-02T11:38:45.487Z"
         }
       ]
     }
