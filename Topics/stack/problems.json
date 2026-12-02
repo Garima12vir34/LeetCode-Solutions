@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-02T12:10:58.502Z",
+  "updatedAt": "2026-12-02T12:11:06.350Z",
   "problems": [
     {
       "frontendId": "20",
@@ -103,7 +103,7 @@
           "filename": "0144-binary-tree-preorder-traversal.java",
           "path": "0144-binary-tree-preorder-traversal/0144-binary-tree-preorder-traversal.java",
           "sha": "7ca6befa1e8a364330c38498145aa9f741e49321",
-          "lastSyncedAt": "2026-12-02T11:40:05.381Z"
+          "lastSyncedAt": "2026-12-02T12:11:06.350Z"
         }
       ]
     },
