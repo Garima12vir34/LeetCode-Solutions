@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-02T11:47:06.046Z",
+  "updatedAt": "2026-12-02T11:47:16.075Z",
   "problems": [
     {
       "frontendId": "21",
@@ -164,6 +164,26 @@
           "path": "0147-insertion-sort-list/0147-insertion-sort-list.java",
           "sha": "1c5df6201bed24181870d654debd17a1a33e1ea7",
           "lastSyncedAt": "2026-12-02T11:38:57.475Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "160",
+      "title": "Intersection of Two Linked Lists",
+      "slug": "intersection-of-two-linked-lists",
+      "problemName": "0160-intersection-of-two-linked-lists",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/intersection-of-two-linked-lists/",
+      "folderPath": "0160-intersection-of-two-linked-lists/",
+      "readmePath": "0160-intersection-of-two-linked-lists/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0160-intersection-of-two-linked-lists.java",
+          "path": "0160-intersection-of-two-linked-lists/0160-intersection-of-two-linked-lists.java",
+          "sha": "9bd95ada58c253897d4eccbfdbb46acbf2552fdb",
+          "lastSyncedAt": "2026-12-02T11:47:16.075Z"
         }
       ]
     },
