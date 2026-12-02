@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-02T12:21:22.671Z",
+  "updatedAt": "2026-12-02T12:37:49.471Z",
   "problems": [
     {
       "frontendId": "2",
@@ -363,7 +363,7 @@
           "filename": "0430-flatten-a-multilevel-doubly-linked-list.java",
           "path": "0430-flatten-a-multilevel-doubly-linked-list/0430-flatten-a-multilevel-doubly-linked-list.java",
           "sha": "7cb1c732796e8f5c3ff77933904f1a9f30a5bc6a",
-          "lastSyncedAt": "2026-12-02T12:10:10.259Z"
+          "lastSyncedAt": "2026-12-02T12:37:49.471Z"
         }
       ]
     },
