@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-02T11:49:44.611Z",
+  "updatedAt": "2026-12-02T11:50:04.838Z",
   "problems": [
     {
       "frontendId": "4",
@@ -644,6 +644,26 @@
           "path": "0907-sum-of-subarray-minimums/0907-sum-of-subarray-minimums.java",
           "sha": "5c8df19098c99e8c5ee7bbc441150a4b3c0f7b9d",
           "lastSyncedAt": "2026-12-02T11:43:45.908Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "992",
+      "title": "Subarrays with K Different Integers",
+      "slug": "subarrays-with-k-different-integers",
+      "problemName": "0992-subarrays-with-k-different-integers",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/subarrays-with-k-different-integers/",
+      "folderPath": "0992-subarrays-with-k-different-integers/",
+      "readmePath": "0992-subarrays-with-k-different-integers/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0992-subarrays-with-k-different-integers.java",
+          "path": "0992-subarrays-with-k-different-integers/0992-subarrays-with-k-different-integers.java",
+          "sha": "c57adc3e3ae3b0cb0c13e729aeff81c8cef908f2",
+          "lastSyncedAt": "2026-12-02T11:50:04.838Z"
         }
       ]
     },
