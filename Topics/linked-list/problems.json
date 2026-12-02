@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-02T12:16:42.587Z",
+  "updatedAt": "2026-12-02T12:16:45.577Z",
   "problems": [
     {
       "frontendId": "2",
@@ -503,7 +503,7 @@
           "filename": "2095-delete-the-middle-node-of-a-linked-list.java",
           "path": "2095-delete-the-middle-node-of-a-linked-list/2095-delete-the-middle-node-of-a-linked-list.java",
           "sha": "7f68a238ab745968220e228884e150797496f8d9",
-          "lastSyncedAt": "2026-12-02T11:48:13.818Z"
+          "lastSyncedAt": "2026-12-02T12:16:45.577Z"
         }
       ]
     }
