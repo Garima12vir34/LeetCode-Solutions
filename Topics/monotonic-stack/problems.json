@@ -5,7 +5,7 @@
     "name": "Monotonic Stack",
     "tagId": "61054"
   },
-  "updatedAt": "2026-12-02T12:14:02.798Z",
+  "updatedAt": "2026-12-02T12:14:09.947Z",
   "problems": [
     {
       "frontendId": "42",
@@ -83,7 +83,7 @@
           "filename": "0496-next-greater-element-i.java",
           "path": "0496-next-greater-element-i/0496-next-greater-element-i.java",
           "sha": "eba4f18e2a0ab54f53c1e250a2c9f6751f077310",
-          "lastSyncedAt": "2026-12-02T11:44:32.332Z"
+          "lastSyncedAt": "2026-12-02T12:14:09.947Z"
         }
       ]
     },
