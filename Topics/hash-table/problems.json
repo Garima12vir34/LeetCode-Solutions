@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-02T12:18:44.287Z",
+  "updatedAt": "2026-12-02T12:18:56.554Z",
   "problems": [
     {
       "frontendId": "1",
@@ -283,7 +283,7 @@
           "filename": "0290-word-pattern.java",
           "path": "0290-word-pattern/0290-word-pattern.java",
           "sha": "d7a62858a43dad7ce69505ae7a20c02f8b9b34cc",
-          "lastSyncedAt": "2026-12-02T11:51:26.531Z"
+          "lastSyncedAt": "2026-12-02T12:18:56.554Z"
         }
       ]
     },
