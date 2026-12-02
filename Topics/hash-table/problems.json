@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-02T11:49:53.811Z",
+  "updatedAt": "2026-12-02T11:50:04.838Z",
   "problems": [
     {
       "frontendId": "76",
@@ -144,6 +144,26 @@
           "path": "0705-design-hashset/0705-design-hashset.java",
           "sha": "bd9a4d3e8e3662c981caf2bce7a7630080593d96",
           "lastSyncedAt": "2026-12-02T11:45:49.330Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "992",
+      "title": "Subarrays with K Different Integers",
+      "slug": "subarrays-with-k-different-integers",
+      "problemName": "0992-subarrays-with-k-different-integers",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/subarrays-with-k-different-integers/",
+      "folderPath": "0992-subarrays-with-k-different-integers/",
+      "readmePath": "0992-subarrays-with-k-different-integers/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0992-subarrays-with-k-different-integers.java",
+          "path": "0992-subarrays-with-k-different-integers/0992-subarrays-with-k-different-integers.java",
+          "sha": "c57adc3e3ae3b0cb0c13e729aeff81c8cef908f2",
+          "lastSyncedAt": "2026-12-02T11:50:04.838Z"
         }
       ]
     }
