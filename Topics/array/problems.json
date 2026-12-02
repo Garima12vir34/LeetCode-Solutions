@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-02T12:44:48.658Z",
+  "updatedAt": "2026-12-02T12:44:53.311Z",
   "problems": [
     {
       "frontendId": "1",
@@ -183,7 +183,7 @@
           "filename": "0039-combination-sum.java",
           "path": "0039-combination-sum/0039-combination-sum.java",
           "sha": "64146b43b607696ff892781f42b425a5681b7a98",
-          "lastSyncedAt": "2026-12-02T12:17:24.447Z"
+          "lastSyncedAt": "2026-12-02T12:44:53.311Z"
         }
       ]
     },
