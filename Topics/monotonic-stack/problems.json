@@ -5,7 +5,7 @@
     "name": "Monotonic Stack",
     "tagId": "61054"
   },
-  "updatedAt": "2026-12-02T12:41:07.793Z",
+  "updatedAt": "2026-12-02T12:41:15.319Z",
   "problems": [
     {
       "frontendId": "42",
@@ -163,7 +163,7 @@
           "filename": "0907-sum-of-subarray-minimums.java",
           "path": "0907-sum-of-subarray-minimums/0907-sum-of-subarray-minimums.java",
           "sha": "5c8df19098c99e8c5ee7bbc441150a4b3c0f7b9d",
-          "lastSyncedAt": "2026-12-02T12:13:38.496Z"
+          "lastSyncedAt": "2026-12-02T12:41:15.319Z"
         }
       ]
     },
