@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-02T11:53:17.680Z",
+  "updatedAt": "2026-12-02T11:53:27.299Z",
   "problems": [
     {
       "frontendId": "3",
@@ -304,6 +304,26 @@
           "path": "0560-subarray-sum-equals-k/0560-subarray-sum-equals-k.java",
           "sha": "9dcd3c13be3746c238056ca2a3d1929e08f768c7",
           "lastSyncedAt": "2026-12-02T11:52:21.789Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "697",
+      "title": "Degree of an Array",
+      "slug": "degree-of-an-array",
+      "problemName": "0697-degree-of-an-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/degree-of-an-array/",
+      "folderPath": "0697-degree-of-an-array/",
+      "readmePath": "0697-degree-of-an-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0697-degree-of-an-array.java",
+          "path": "0697-degree-of-an-array/0697-degree-of-an-array.java",
+          "sha": "8eb64da9d844ad67f34abc14ce9c66f3c6ca398f",
+          "lastSyncedAt": "2026-12-02T11:53:27.299Z"
         }
       ]
     },
