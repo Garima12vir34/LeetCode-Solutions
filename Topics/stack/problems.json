@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-02T11:44:23.082Z",
+  "updatedAt": "2026-12-02T11:44:32.332Z",
   "problems": [
     {
       "frontendId": "42",
@@ -144,6 +144,26 @@
           "path": "0445-add-two-numbers-ii/0445-add-two-numbers-ii.java",
           "sha": "e4164f61c23faf8ecbd6ce79c92186164d01383e",
           "lastSyncedAt": "2026-12-02T11:39:06.267Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "496",
+      "title": "Next Greater Element I",
+      "slug": "next-greater-element-i",
+      "problemName": "0496-next-greater-element-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/next-greater-element-i/",
+      "folderPath": "0496-next-greater-element-i/",
+      "readmePath": "0496-next-greater-element-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0496-next-greater-element-i.java",
+          "path": "0496-next-greater-element-i/0496-next-greater-element-i.java",
+          "sha": "eba4f18e2a0ab54f53c1e250a2c9f6751f077310",
+          "lastSyncedAt": "2026-12-02T11:44:32.332Z"
         }
       ]
     },
