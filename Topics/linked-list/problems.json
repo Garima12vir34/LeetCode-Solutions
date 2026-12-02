@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-02T12:16:50.072Z",
+  "updatedAt": "2026-12-02T12:20:56.794Z",
   "problems": [
     {
       "frontendId": "2",
@@ -263,7 +263,7 @@
           "filename": "0203-remove-linked-list-elements.java",
           "path": "0203-remove-linked-list-elements/0203-remove-linked-list-elements.java",
           "sha": "5c063c0e0d2998dd210b45b732020bdff47437d1",
-          "lastSyncedAt": "2026-12-02T11:54:31.514Z"
+          "lastSyncedAt": "2026-12-02T12:20:56.794Z"
         }
       ]
     },
