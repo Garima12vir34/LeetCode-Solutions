@@ -6,7 +6,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 119 | 49 | 61 | 9 |
+| 120 | 50 | 61 | 9 |
 
 ## Activity
 
@@ -29,7 +29,7 @@
 | 2026-07-25 | 1 |
 | 2026-09-20 | 1 |
 | 2026-09-23 | 3 |
-| 2026-12-02 | 1 |
+| 2026-12-02 | 2 |
 
 ## Top Tags
 
@@ -40,21 +40,21 @@
 | Linked List | 25 | 21% |
 | Stack | 22 | 18% |
 | Binary Search | 20 | 17% |
-| Binary Tree | 18 | 15% |
-| Tree | 18 | 15% |
-| Depth-First Search | 16 | 13% |
+| Binary Tree | 19 | 16% |
+| Tree | 19 | 16% |
+| Depth-First Search | 17 | 14% |
 | Two Pointers | 16 | 13% |
-| String | 12 | 10% |
+| String | 13 | 11% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
 | [Array](Topics/array/) | 61 |
-| [Backtracking](Topics/backtracking/) | 6 |
+| [Backtracking](Topics/backtracking/) | 7 |
 | [Binary Lifting](Topics/binary-lifting/) | 1 |
 | [Binary Search](Topics/binary-search/) | 20 |
-| [Binary Tree](Topics/binary-tree/) | 18 |
+| [Binary Tree](Topics/binary-tree/) | 19 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 3 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 9 |
@@ -62,7 +62,7 @@
 | [Counting](Topics/counting/) | 3 |
 | [Counting Sort](Topics/counting-sort/) | 1 |
 | [Data Stream](Topics/data-stream/) | 2 |
-| [Depth-First Search](Topics/depth-first-search/) | 16 |
+| [Depth-First Search](Topics/depth-first-search/) | 17 |
 | [Design](Topics/design/) | 8 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 4 |
 | [Doubly-Linked List](Topics/doubly-linked-list/) | 2 |
@@ -91,9 +91,9 @@
 | [Sliding Window](Topics/sliding-window/) | 10 |
 | [Sorting](Topics/sorting/) | 9 |
 | [Stack](Topics/stack/) | 22 |
-| [String](Topics/string/) | 12 |
+| [String](Topics/string/) | 13 |
 | [Tournament Sort](Topics/tournament-sort/) | 1 |
-| [Tree](Topics/tree/) | 18 |
+| [Tree](Topics/tree/) | 19 |
 | [Two Pointers](Topics/two-pointers/) | 16 |
 | [Union-Find](Topics/union-find/) | 1 |
 <!---LeetHub Summary End-->
