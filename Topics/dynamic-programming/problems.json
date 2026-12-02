@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-02T12:13:46.588Z",
+  "updatedAt": "2026-12-02T12:16:52.399Z",
   "problems": [
     {
       "frontendId": "42",
@@ -103,7 +103,7 @@
           "filename": "0509-fibonacci-number.java",
           "path": "0509-fibonacci-number/0509-fibonacci-number.java",
           "sha": "125442063e700ac3ab15fa83a1ce372edadfa424",
-          "lastSyncedAt": "2026-12-02T11:48:26.354Z"
+          "lastSyncedAt": "2026-12-02T12:16:52.399Z"
         }
       ]
     },
