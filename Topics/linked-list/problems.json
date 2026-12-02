@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-02T11:48:07.821Z",
+  "updatedAt": "2026-12-02T11:48:13.818Z",
   "problems": [
     {
       "frontendId": "2",
@@ -384,6 +384,26 @@
           "path": "1472-design-browser-history/1472-design-browser-history.java",
           "sha": "1938d49655135cf28f189a696954108fbfa25d70",
           "lastSyncedAt": "2026-12-02T11:45:33.164Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2095",
+      "title": "Delete the Middle Node of a Linked List",
+      "slug": "delete-the-middle-node-of-a-linked-list",
+      "problemName": "2095-delete-the-middle-node-of-a-linked-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/",
+      "folderPath": "2095-delete-the-middle-node-of-a-linked-list/",
+      "readmePath": "2095-delete-the-middle-node-of-a-linked-list/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2095-delete-the-middle-node-of-a-linked-list.java",
+          "path": "2095-delete-the-middle-node-of-a-linked-list/2095-delete-the-middle-node-of-a-linked-list.java",
+          "sha": "7f68a238ab745968220e228884e150797496f8d9",
+          "lastSyncedAt": "2026-12-02T11:48:13.818Z"
         }
       ]
     }
