@@ -5,7 +5,7 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-02T12:22:17.526Z",
+  "updatedAt": "2026-12-02T12:22:25.915Z",
   "problems": [
     {
       "frontendId": "94",
@@ -43,7 +43,7 @@
           "filename": "0100-same-tree.java",
           "path": "0100-same-tree/0100-same-tree.java",
           "sha": "e2c102b1a5aba0cc78a0e0d13580dd9f72df0b9c",
-          "lastSyncedAt": "2026-12-02T11:56:43.920Z"
+          "lastSyncedAt": "2026-12-02T12:22:25.915Z"
         }
       ]
     },
