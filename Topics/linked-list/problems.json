@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-02T13:36:48.811Z",
+  "updatedAt": "2026-12-02T13:36:54.837Z",
   "problems": [
     {
       "frontendId": "2",
@@ -123,7 +123,7 @@
           "filename": "0061-rotate-list.java",
           "path": "0061-rotate-list/0061-rotate-list.java",
           "sha": "b366f4af79bc7d0912af8aa5619141cd5fdbaa30",
-          "lastSyncedAt": "2026-12-02T12:43:11.997Z"
+          "lastSyncedAt": "2026-12-02T13:36:54.837Z"
         }
       ]
     },
