@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-02T11:46:53.141Z",
+  "updatedAt": "2026-12-02T11:47:06.046Z",
   "problems": [
     {
       "frontendId": "21",
@@ -104,6 +104,26 @@
           "path": "0138-copy-list-with-random-pointer/0138-copy-list-with-random-pointer.java",
           "sha": "b1a619d479ecb591ad2fc68d8c0bc8119fadfeb1",
           "lastSyncedAt": "2026-12-02T11:46:05.124Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "141",
+      "title": "Linked List Cycle",
+      "slug": "linked-list-cycle",
+      "problemName": "0141-linked-list-cycle",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/linked-list-cycle/",
+      "folderPath": "0141-linked-list-cycle/",
+      "readmePath": "0141-linked-list-cycle/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0141-linked-list-cycle.java",
+          "path": "0141-linked-list-cycle/0141-linked-list-cycle.java",
+          "sha": "60eda850a05c09e810b22a2c279c3f62dfd23c27",
+          "lastSyncedAt": "2026-12-02T11:47:06.046Z"
         }
       ]
     },
