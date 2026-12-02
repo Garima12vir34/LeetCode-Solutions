@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-02T13:40:57.630Z",
+  "updatedAt": "2026-12-02T13:53:36.325Z",
   "problems": [
     {
       "frontendId": "410",
@@ -23,7 +23,7 @@
           "filename": "0410-split-array-largest-sum.java",
           "path": "0410-split-array-largest-sum/0410-split-array-largest-sum.java",
           "sha": "8204c05ea3e5483cbbcb5dec58fbea48f36546aa",
-          "lastSyncedAt": "2026-12-02T13:32:50.120Z"
+          "lastSyncedAt": "2026-12-02T13:53:36.325Z"
         }
       ]
     },
