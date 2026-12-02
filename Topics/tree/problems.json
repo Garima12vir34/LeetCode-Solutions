@@ -5,7 +5,7 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-02T12:50:45.899Z",
+  "updatedAt": "2026-12-02T12:50:52.349Z",
   "problems": [
     {
       "frontendId": "94",
@@ -103,7 +103,7 @@
           "filename": "0103-binary-tree-zigzag-level-order-traversal.java",
           "path": "0103-binary-tree-zigzag-level-order-traversal/0103-binary-tree-zigzag-level-order-traversal.java",
           "sha": "5ec1d5a6aa6d19948078237e4bf07f10ccb3afe2",
-          "lastSyncedAt": "2026-12-02T12:23:11.795Z"
+          "lastSyncedAt": "2026-12-02T12:50:52.349Z"
         }
       ]
     },
