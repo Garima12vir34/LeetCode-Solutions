@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-02T12:40:33.798Z",
+  "updatedAt": "2026-12-02T12:40:38.089Z",
   "problems": [
     {
       "frontendId": "4",
@@ -263,7 +263,7 @@
           "filename": "0704-binary-search.java",
           "path": "0704-binary-search/0704-binary-search.java",
           "sha": "68779cd1960202c42327621ba95f6f405529e057",
-          "lastSyncedAt": "2026-12-02T12:13:02.693Z"
+          "lastSyncedAt": "2026-12-02T12:40:38.089Z"
         }
       ]
     },
