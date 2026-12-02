@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-02T12:13:46.588Z",
+  "updatedAt": "2026-12-02T12:15:39.780Z",
   "problems": [
     {
       "frontendId": "11",
@@ -103,7 +103,7 @@
           "filename": "0061-rotate-list.java",
           "path": "0061-rotate-list/0061-rotate-list.java",
           "sha": "b366f4af79bc7d0912af8aa5619141cd5fdbaa30",
-          "lastSyncedAt": "2026-12-02T11:46:38.227Z"
+          "lastSyncedAt": "2026-12-02T12:15:39.780Z"
         }
       ]
     },
