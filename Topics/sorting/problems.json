@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-02T12:46:56.045Z",
+  "updatedAt": "2026-12-02T12:47:30.252Z",
   "problems": [
     {
       "frontendId": "15",
@@ -123,7 +123,7 @@
           "filename": "0389-find-the-difference.java",
           "path": "0389-find-the-difference/0389-find-the-difference.java",
           "sha": "054f28be2289e81e241ec5de81b5fa29073f1221",
-          "lastSyncedAt": "2026-12-02T12:19:59.616Z"
+          "lastSyncedAt": "2026-12-02T12:47:30.252Z"
         }
       ]
     },
