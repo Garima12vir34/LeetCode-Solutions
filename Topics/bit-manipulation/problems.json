@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-02T11:49:02.368Z",
+  "updatedAt": "2026-12-02T11:53:01.793Z",
   "problems": [
     {
       "frontendId": "78",
@@ -44,6 +44,26 @@
           "path": "0090-subsets-ii/0090-subsets-ii.java",
           "sha": "c5e2c964ce58293011ca32bbffcfa3f56f5c12da",
           "lastSyncedAt": "2026-12-02T11:48:51.214Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "389",
+      "title": "Find the Difference",
+      "slug": "find-the-difference",
+      "problemName": "0389-find-the-difference",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-difference/",
+      "folderPath": "0389-find-the-difference/",
+      "readmePath": "0389-find-the-difference/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0389-find-the-difference.java",
+          "path": "0389-find-the-difference/0389-find-the-difference.java",
+          "sha": "054f28be2289e81e241ec5de81b5fa29073f1221",
+          "lastSyncedAt": "2026-12-02T11:53:01.793Z"
         }
       ]
     }
