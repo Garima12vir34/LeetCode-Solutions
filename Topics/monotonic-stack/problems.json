@@ -5,7 +5,7 @@
     "name": "Monotonic Stack",
     "tagId": "61054"
   },
-  "updatedAt": "2026-12-02T11:38:28.175Z",
+  "updatedAt": "2026-12-02T11:39:17.358Z",
   "problems": [
     {
       "frontendId": "84",
@@ -24,6 +24,26 @@
           "path": "0084-largest-rectangle-in-histogram/0084-largest-rectangle-in-histogram.java",
           "sha": "6ada5f8ea141ee8428ee9747470839aae52fa6e4",
           "lastSyncedAt": "2026-12-02T11:38:28.175Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1019",
+      "title": "Next Greater Node In Linked List",
+      "slug": "next-greater-node-in-linked-list",
+      "problemName": "1019-next-greater-node-in-linked-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/next-greater-node-in-linked-list/",
+      "folderPath": "1019-next-greater-node-in-linked-list/",
+      "readmePath": "1019-next-greater-node-in-linked-list/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1019-next-greater-node-in-linked-list.java",
+          "path": "1019-next-greater-node-in-linked-list/1019-next-greater-node-in-linked-list.java",
+          "sha": "bb5696e46b57001b376483e6c731bb114cb563a4",
+          "lastSyncedAt": "2026-12-02T11:39:17.358Z"
         }
       ]
     }
