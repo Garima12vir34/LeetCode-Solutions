@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-02T11:49:02.368Z",
+  "updatedAt": "2026-12-02T11:49:10.974Z",
   "problems": [
     {
       "frontendId": "4",
@@ -84,6 +84,26 @@
           "path": "0035-search-insert-position/0035-search-insert-position.java",
           "sha": "fd6eb6cd34bfdfa5b63cc3511aa514a952991825",
           "lastSyncedAt": "2026-12-02T11:42:43.759Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "40",
+      "title": "Combination Sum II",
+      "slug": "combination-sum-ii",
+      "problemName": "0040-combination-sum-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/combination-sum-ii/",
+      "folderPath": "0040-combination-sum-ii/",
+      "readmePath": "0040-combination-sum-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0040-combination-sum-ii.java",
+          "path": "0040-combination-sum-ii/0040-combination-sum-ii.java",
+          "sha": "31dc41edc6788469aeeb9cd60331e43efed62044",
+          "lastSyncedAt": "2026-12-02T11:49:10.974Z"
         }
       ]
     },
