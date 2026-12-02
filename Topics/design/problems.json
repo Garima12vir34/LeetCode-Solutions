@@ -5,8 +5,28 @@
     "name": "Design",
     "tagId": "25"
   },
-  "updatedAt": "2026-12-02T11:42:58.312Z",
+  "updatedAt": "2026-12-02T11:44:44.452Z",
   "problems": [
+    {
+      "frontendId": "155",
+      "title": "Min Stack",
+      "slug": "min-stack",
+      "problemName": "0155-min-stack",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/min-stack/",
+      "folderPath": "0155-min-stack/",
+      "readmePath": "0155-min-stack/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0155-min-stack.java",
+          "path": "0155-min-stack/0155-min-stack.java",
+          "sha": "55fb44751eb982b7ffdcdcc7f737b67f4f9153d5",
+          "lastSyncedAt": "2026-12-02T11:44:44.452Z"
+        }
+      ]
+    },
     {
       "frontendId": "901",
       "title": "Online Stock Span",
