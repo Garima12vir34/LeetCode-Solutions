@@ -5,7 +5,7 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-02T12:21:55.096Z",
+  "updatedAt": "2026-12-02T12:22:02.402Z",
   "problems": [
     {
       "frontendId": "94",
@@ -203,7 +203,7 @@
           "filename": "0112-path-sum.java",
           "path": "0112-path-sum/0112-path-sum.java",
           "sha": "591c0b0ae0a29ae9315b1e8e576efa349b9a367e",
-          "lastSyncedAt": "2026-12-02T11:56:14.313Z"
+          "lastSyncedAt": "2026-12-02T12:22:02.402Z"
         }
       ]
     },
