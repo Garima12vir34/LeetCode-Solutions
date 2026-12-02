@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-02T11:51:51.254Z",
+  "updatedAt": "2026-12-02T11:52:21.789Z",
   "problems": [
     {
       "frontendId": "3",
@@ -204,6 +204,26 @@
           "path": "0496-next-greater-element-i/0496-next-greater-element-i.java",
           "sha": "eba4f18e2a0ab54f53c1e250a2c9f6751f077310",
           "lastSyncedAt": "2026-12-02T11:44:32.332Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "560",
+      "title": "Subarray Sum Equals K",
+      "slug": "subarray-sum-equals-k",
+      "problemName": "0560-subarray-sum-equals-k",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/subarray-sum-equals-k/",
+      "folderPath": "0560-subarray-sum-equals-k/",
+      "readmePath": "0560-subarray-sum-equals-k/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0560-subarray-sum-equals-k.java",
+          "path": "0560-subarray-sum-equals-k/0560-subarray-sum-equals-k.java",
+          "sha": "9dcd3c13be3746c238056ca2a3d1929e08f768c7",
+          "lastSyncedAt": "2026-12-02T11:52:21.789Z"
         }
       ]
     },
