@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-02T11:42:58.312Z",
+  "updatedAt": "2026-12-02T11:43:13.262Z",
   "problems": [
     {
       "frontendId": "84",
@@ -84,6 +84,26 @@
           "path": "0145-binary-tree-postorder-traversal/0145-binary-tree-postorder-traversal.java",
           "sha": "533fc7967631fa6472f1b399906c3791670e09ed",
           "lastSyncedAt": "2026-12-02T11:39:44.605Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "402",
+      "title": "Remove K Digits",
+      "slug": "remove-k-digits",
+      "problemName": "0402-remove-k-digits",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-k-digits/",
+      "folderPath": "0402-remove-k-digits/",
+      "readmePath": "0402-remove-k-digits/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0402-remove-k-digits.java",
+          "path": "0402-remove-k-digits/0402-remove-k-digits.java",
+          "sha": "a17ff4d99ad5dceaa8be40a2edb1eeb2bf17335e",
+          "lastSyncedAt": "2026-12-02T11:43:13.262Z"
         }
       ]
     },
