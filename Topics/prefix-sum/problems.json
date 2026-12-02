@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-02T11:50:57.488Z",
+  "updatedAt": "2026-12-02T11:51:17.853Z",
   "problems": [
     {
       "frontendId": "410",
@@ -84,6 +84,26 @@
           "path": "1248-count-number-of-nice-subarrays/1248-count-number-of-nice-subarrays.java",
           "sha": "2d56859fb83e00b033db02a84d94538fe66fb846",
           "lastSyncedAt": "2026-12-02T11:50:17.138Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1423",
+      "title": "Maximum Points You Can Obtain from Cards",
+      "slug": "maximum-points-you-can-obtain-from-cards",
+      "problemName": "1423-maximum-points-you-can-obtain-from-cards",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-points-you-can-obtain-from-cards/",
+      "folderPath": "1423-maximum-points-you-can-obtain-from-cards/",
+      "readmePath": "1423-maximum-points-you-can-obtain-from-cards/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1423-maximum-points-you-can-obtain-from-cards.java",
+          "path": "1423-maximum-points-you-can-obtain-from-cards/1423-maximum-points-you-can-obtain-from-cards.java",
+          "sha": "c303783f4e84eb3ed93c3d782ec9b8e4a25a1062",
+          "lastSyncedAt": "2026-12-02T11:51:17.853Z"
         }
       ]
     }
