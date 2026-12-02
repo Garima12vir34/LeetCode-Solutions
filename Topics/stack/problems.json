@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-02T11:40:05.381Z",
+  "updatedAt": "2026-12-02T11:42:58.312Z",
   "problems": [
     {
       "frontendId": "84",
@@ -104,6 +104,26 @@
           "path": "0445-add-two-numbers-ii/0445-add-two-numbers-ii.java",
           "sha": "e4164f61c23faf8ecbd6ce79c92186164d01383e",
           "lastSyncedAt": "2026-12-02T11:39:06.267Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "901",
+      "title": "Online Stock Span",
+      "slug": "online-stock-span",
+      "problemName": "0901-online-stock-span",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/online-stock-span/",
+      "folderPath": "0901-online-stock-span/",
+      "readmePath": "0901-online-stock-span/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0901-online-stock-span.java",
+          "path": "0901-online-stock-span/0901-online-stock-span.java",
+          "sha": "56f1b744ddebb89bb6ceaa918f663a9143b56671",
+          "lastSyncedAt": "2026-12-02T11:42:58.312Z"
         }
       ]
     },
