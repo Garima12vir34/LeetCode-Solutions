@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-02T12:18:03.376Z",
+  "updatedAt": "2026-12-02T12:18:14.097Z",
   "problems": [
     {
       "frontendId": "3",
@@ -103,7 +103,7 @@
           "filename": "0930-binary-subarrays-with-sum.java",
           "path": "0930-binary-subarrays-with-sum/0930-binary-subarrays-with-sum.java",
           "sha": "aca38d459c64ab0e4288892d7dd11f5c82ab3471",
-          "lastSyncedAt": "2026-12-02T11:50:29.633Z"
+          "lastSyncedAt": "2026-12-02T12:18:14.097Z"
         }
       ]
     },
