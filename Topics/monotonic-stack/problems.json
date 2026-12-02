@@ -5,7 +5,7 @@
     "name": "Monotonic Stack",
     "tagId": "61054"
   },
-  "updatedAt": "2026-12-02T12:40:42.300Z",
+  "updatedAt": "2026-12-02T12:40:52.387Z",
   "problems": [
     {
       "frontendId": "42",
@@ -63,7 +63,7 @@
           "filename": "0402-remove-k-digits.java",
           "path": "0402-remove-k-digits/0402-remove-k-digits.java",
           "sha": "a17ff4d99ad5dceaa8be40a2edb1eeb2bf17335e",
-          "lastSyncedAt": "2026-12-02T12:13:17.227Z"
+          "lastSyncedAt": "2026-12-02T12:40:52.387Z"
         }
       ]
     },
