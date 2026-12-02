@@ -5,7 +5,7 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-02T12:23:18.770Z",
+  "updatedAt": "2026-12-02T12:37:28.974Z",
   "problems": [
     {
       "frontendId": "94",
@@ -303,7 +303,7 @@
           "filename": "0199-binary-tree-right-side-view.java",
           "path": "0199-binary-tree-right-side-view/0199-binary-tree-right-side-view.java",
           "sha": "8fc49f49afaab783cd88ee2434a1bacc413f57f7",
-          "lastSyncedAt": "2026-12-02T12:09:49.332Z"
+          "lastSyncedAt": "2026-12-02T12:37:28.974Z"
         }
       ]
     },
