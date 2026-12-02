@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-02T11:47:24.470Z",
+  "updatedAt": "2026-12-02T11:48:41.496Z",
   "problems": [
     {
       "frontendId": "4",
@@ -104,6 +104,26 @@
           "path": "0042-trapping-rain-water/0042-trapping-rain-water.java",
           "sha": "04a0910fa1ca75adff630a1ca3c6c5e5b41b9fc1",
           "lastSyncedAt": "2026-12-02T11:43:56.580Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "46",
+      "title": "Permutations",
+      "slug": "permutations",
+      "problemName": "0046-permutations",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/permutations/",
+      "folderPath": "0046-permutations/",
+      "readmePath": "0046-permutations/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0046-permutations.java",
+          "path": "0046-permutations/0046-permutations.java",
+          "sha": "20866784a98e89f4dbe8c6234a470b8d89c06260",
+          "lastSyncedAt": "2026-12-02T11:48:41.496Z"
         }
       ]
     },
