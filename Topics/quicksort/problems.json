@@ -5,7 +5,7 @@
     "name": "Quicksort",
     "tagId": "68362"
   },
-  "updatedAt": "2026-12-02T12:21:35.783Z",
+  "updatedAt": "2026-12-02T12:49:18.393Z",
   "problems": [
     {
       "frontendId": "75",
@@ -23,7 +23,7 @@
           "filename": "0075-sort-colors.java",
           "path": "0075-sort-colors/0075-sort-colors.java",
           "sha": "639572045c685a55021dca0cf8666f0d1da8a180",
-          "lastSyncedAt": "2026-12-02T12:21:35.783Z"
+          "lastSyncedAt": "2026-12-02T12:49:18.393Z"
         }
       ]
     }
