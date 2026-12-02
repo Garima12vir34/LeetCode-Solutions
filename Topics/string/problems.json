@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-02T12:45:53.136Z",
+  "updatedAt": "2026-12-02T12:46:16.201Z",
   "problems": [
     {
       "frontendId": "3",
@@ -23,7 +23,7 @@
           "filename": "0003-longest-substring-without-repeating-characters.java",
           "path": "0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.java",
           "sha": "48447d57d693f6f14defde6890f7108204046f4a",
-          "lastSyncedAt": "2026-12-02T12:18:44.287Z"
+          "lastSyncedAt": "2026-12-02T12:46:16.201Z"
         }
       ]
     },
