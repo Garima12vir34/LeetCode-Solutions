@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-02T11:46:38.227Z",
+  "updatedAt": "2026-12-02T11:46:53.141Z",
   "problems": [
     {
       "frontendId": "42",
@@ -44,6 +44,26 @@
           "path": "0061-rotate-list/0061-rotate-list.java",
           "sha": "b366f4af79bc7d0912af8aa5619141cd5fdbaa30",
           "lastSyncedAt": "2026-12-02T11:46:38.227Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "142",
+      "title": "Linked List Cycle II",
+      "slug": "linked-list-cycle-ii",
+      "problemName": "0142-linked-list-cycle-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/linked-list-cycle-ii/",
+      "folderPath": "0142-linked-list-cycle-ii/",
+      "readmePath": "0142-linked-list-cycle-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0142-linked-list-cycle-ii.java",
+          "path": "0142-linked-list-cycle-ii/0142-linked-list-cycle-ii.java",
+          "sha": "f8df1a9e4be16b0569a6e46f69700dfd28632b51",
+          "lastSyncedAt": "2026-12-02T11:46:53.141Z"
         }
       ]
     }
