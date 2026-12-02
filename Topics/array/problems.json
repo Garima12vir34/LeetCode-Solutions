@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-02T13:43:07.372Z",
+  "updatedAt": "2026-12-02T13:43:17.260Z",
   "problems": [
     {
       "frontendId": "1",
@@ -303,7 +303,7 @@
           "filename": "0075-sort-colors.java",
           "path": "0075-sort-colors/0075-sort-colors.java",
           "sha": "639572045c685a55021dca0cf8666f0d1da8a180",
-          "lastSyncedAt": "2026-12-02T12:49:18.393Z"
+          "lastSyncedAt": "2026-12-02T13:43:17.260Z"
         }
       ]
     },
