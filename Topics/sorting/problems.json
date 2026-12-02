@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-02T13:31:25.020Z",
+  "updatedAt": "2026-12-02T13:33:01.487Z",
   "problems": [
     {
       "frontendId": "15",
@@ -183,7 +183,7 @@
           "filename": "1552-magnetic-force-between-two-balls.java",
           "path": "1552-magnetic-force-between-two-balls/1552-magnetic-force-between-two-balls.java",
           "sha": "86fa7da0600fb96deb4974c1bb104a39ee7ce0a0",
-          "lastSyncedAt": "2026-12-02T12:39:31.363Z"
+          "lastSyncedAt": "2026-12-02T13:33:01.487Z"
         }
       ]
     }
