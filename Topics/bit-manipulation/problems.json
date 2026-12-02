@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-02T13:38:17.901Z",
+  "updatedAt": "2026-12-02T13:38:26.349Z",
   "problems": [
     {
       "frontendId": "78",
@@ -23,7 +23,7 @@
           "filename": "0078-subsets.java",
           "path": "0078-subsets/0078-subsets.java",
           "sha": "7599f719b2e6d85aa488a808bbcff7c1abf87ed2",
-          "lastSyncedAt": "2026-12-02T12:44:42.091Z"
+          "lastSyncedAt": "2026-12-02T13:38:26.349Z"
         }
       ]
     },
