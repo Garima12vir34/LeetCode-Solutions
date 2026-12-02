@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-02T11:40:31.425Z",
+  "updatedAt": "2026-12-02T11:40:41.320Z",
   "problems": [
     {
       "frontendId": "74",
@@ -84,6 +84,26 @@
           "path": "1019-next-greater-node-in-linked-list/1019-next-greater-node-in-linked-list.java",
           "sha": "bb5696e46b57001b376483e6c731bb114cb563a4",
           "lastSyncedAt": "2026-12-02T11:39:17.358Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2643",
+      "title": "Row With Maximum Ones",
+      "slug": "row-with-maximum-ones",
+      "problemName": "2643-row-with-maximum-ones",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/row-with-maximum-ones/",
+      "folderPath": "2643-row-with-maximum-ones/",
+      "readmePath": "2643-row-with-maximum-ones/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2643-row-with-maximum-ones.java",
+          "path": "2643-row-with-maximum-ones/2643-row-with-maximum-ones.java",
+          "sha": "8157678ee9a7049cf0a3b95ab8ccd22e6fe526a6",
+          "lastSyncedAt": "2026-12-02T11:40:41.320Z"
         }
       ]
     }
