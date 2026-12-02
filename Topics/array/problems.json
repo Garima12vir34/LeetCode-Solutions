@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-02T13:38:57.323Z",
+  "updatedAt": "2026-12-02T13:39:10.984Z",
   "problems": [
     {
       "frontendId": "1",
@@ -963,7 +963,7 @@
           "filename": "0992-subarrays-with-k-different-integers.java",
           "path": "0992-subarrays-with-k-different-integers/0992-subarrays-with-k-different-integers.java",
           "sha": "c57adc3e3ae3b0cb0c13e729aeff81c8cef908f2",
-          "lastSyncedAt": "2026-12-02T12:45:26.236Z"
+          "lastSyncedAt": "2026-12-02T13:39:10.984Z"
         }
       ]
     },
