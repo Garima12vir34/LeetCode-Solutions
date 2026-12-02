@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-02T13:32:33.326Z",
+  "updatedAt": "2026-12-02T13:32:44.092Z",
   "problems": [
     {
       "frontendId": "4",
@@ -23,7 +23,7 @@
           "filename": "0004-median-of-two-sorted-arrays.java",
           "path": "0004-median-of-two-sorted-arrays/0004-median-of-two-sorted-arrays.java",
           "sha": "ddb26c1bff3c16f2c46ecc34904537b6d61a875b",
-          "lastSyncedAt": "2026-12-02T12:39:14.285Z"
+          "lastSyncedAt": "2026-12-02T13:32:44.092Z"
         }
       ]
     },
