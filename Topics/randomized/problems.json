@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "randomized",
+    "name": "Randomized",
+    "tagId": "61075"
+  },
+  "updatedAt": "2026-12-02T11:51:33.625Z",
+  "problems": [
+    {
+      "frontendId": "380",
+      "title": "Insert Delete GetRandom O(1)",
+      "slug": "insert-delete-getrandom-o1",
+      "problemName": "0380-insert-delete-getrandom-o1",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/insert-delete-getrandom-o1/",
+      "folderPath": "0380-insert-delete-getrandom-o1/",
+      "readmePath": "0380-insert-delete-getrandom-o1/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0380-insert-delete-getrandom-o1.java",
+          "path": "0380-insert-delete-getrandom-o1/0380-insert-delete-getrandom-o1.java",
+          "sha": "74d74afd5b0d97196d44ce3539530c2b0bcef219",
+          "lastSyncedAt": "2026-12-02T11:51:33.625Z"
+        }
+      ]
+    }
+  ]
+}
