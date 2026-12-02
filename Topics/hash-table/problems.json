@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-02T13:37:12.232Z",
+  "updatedAt": "2026-12-02T13:37:19.884Z",
   "problems": [
     {
       "frontendId": "1",
@@ -203,7 +203,7 @@
           "filename": "0160-intersection-of-two-linked-lists.java",
           "path": "0160-intersection-of-two-linked-lists/0160-intersection-of-two-linked-lists.java",
           "sha": "9bd95ada58c253897d4eccbfdbb46acbf2552fdb",
-          "lastSyncedAt": "2026-12-02T12:43:39.136Z"
+          "lastSyncedAt": "2026-12-02T13:37:19.884Z"
         }
       ]
     },
