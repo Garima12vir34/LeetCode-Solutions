@@ -5,8 +5,28 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-12-02T11:49:10.974Z",
+  "updatedAt": "2026-12-02T11:49:18.140Z",
   "problems": [
+    {
+      "frontendId": "39",
+      "title": "Combination Sum",
+      "slug": "combination-sum",
+      "problemName": "0039-combination-sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/combination-sum/",
+      "folderPath": "0039-combination-sum/",
+      "readmePath": "0039-combination-sum/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0039-combination-sum.java",
+          "path": "0039-combination-sum/0039-combination-sum.java",
+          "sha": "64146b43b607696ff892781f42b425a5681b7a98",
+          "lastSyncedAt": "2026-12-02T11:49:18.140Z"
+        }
+      ]
+    },
     {
       "frontendId": "40",
       "title": "Combination Sum II",
