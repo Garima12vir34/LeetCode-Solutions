@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-02T11:38:28.175Z",
+  "updatedAt": "2026-12-02T11:39:06.267Z",
   "problems": [
     {
       "frontendId": "84",
@@ -24,6 +24,26 @@
           "path": "0084-largest-rectangle-in-histogram/0084-largest-rectangle-in-histogram.java",
           "sha": "6ada5f8ea141ee8428ee9747470839aae52fa6e4",
           "lastSyncedAt": "2026-12-02T11:38:28.175Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "445",
+      "title": "Add Two Numbers II",
+      "slug": "add-two-numbers-ii",
+      "problemName": "0445-add-two-numbers-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/add-two-numbers-ii/",
+      "folderPath": "0445-add-two-numbers-ii/",
+      "readmePath": "0445-add-two-numbers-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0445-add-two-numbers-ii.java",
+          "path": "0445-add-two-numbers-ii/0445-add-two-numbers-ii.java",
+          "sha": "e4164f61c23faf8ecbd6ce79c92186164d01383e",
+          "lastSyncedAt": "2026-12-02T11:39:06.267Z"
         }
       ]
     }
