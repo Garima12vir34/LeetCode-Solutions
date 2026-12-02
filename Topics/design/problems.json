@@ -5,7 +5,7 @@
     "name": "Design",
     "tagId": "25"
   },
-  "updatedAt": "2026-12-02T12:15:05.630Z",
+  "updatedAt": "2026-12-02T12:16:37.372Z",
   "problems": [
     {
       "frontendId": "155",
@@ -123,7 +123,7 @@
           "filename": "0707-design-linked-list.java",
           "path": "0707-design-linked-list/0707-design-linked-list.java",
           "sha": "1317a35b576d26ce72917bbd25b7f04c5cf8e70a",
-          "lastSyncedAt": "2026-12-02T11:47:59.799Z"
+          "lastSyncedAt": "2026-12-02T12:16:37.372Z"
         }
       ]
     },
