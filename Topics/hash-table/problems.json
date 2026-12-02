@@ -5,8 +5,28 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-02T11:47:16.075Z",
+  "updatedAt": "2026-12-02T11:49:53.811Z",
   "problems": [
+    {
+      "frontendId": "76",
+      "title": "Minimum Window Substring",
+      "slug": "minimum-window-substring",
+      "problemName": "0076-minimum-window-substring",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-window-substring/",
+      "folderPath": "0076-minimum-window-substring/",
+      "readmePath": "0076-minimum-window-substring/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0076-minimum-window-substring.java",
+          "path": "0076-minimum-window-substring/0076-minimum-window-substring.java",
+          "sha": "e73be051acd0a3f22bed8ee185a9fcc7e7319672",
+          "lastSyncedAt": "2026-12-02T11:49:53.811Z"
+        }
+      ]
+    },
     {
       "frontendId": "138",
       "title": "Copy List with Random Pointer",
