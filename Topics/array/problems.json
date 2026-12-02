@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-02T11:53:17.680Z",
+  "updatedAt": "2026-12-02T11:53:27.299Z",
   "problems": [
     {
       "frontendId": "4",
@@ -584,6 +584,26 @@
           "path": "0643-maximum-average-subarray-i/0643-maximum-average-subarray-i.java",
           "sha": "23e56d48047fc72173566366d5ad0a09c34b8dab",
           "lastSyncedAt": "2026-12-02T11:49:44.611Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "697",
+      "title": "Degree of an Array",
+      "slug": "degree-of-an-array",
+      "problemName": "0697-degree-of-an-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/degree-of-an-array/",
+      "folderPath": "0697-degree-of-an-array/",
+      "readmePath": "0697-degree-of-an-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0697-degree-of-an-array.java",
+          "path": "0697-degree-of-an-array/0697-degree-of-an-array.java",
+          "sha": "8eb64da9d844ad67f34abc14ce9c66f3c6ca398f",
+          "lastSyncedAt": "2026-12-02T11:53:27.299Z"
         }
       ]
     },
