@@ -5,7 +5,7 @@
     "name": "Monotonic Stack",
     "tagId": "61054"
   },
-  "updatedAt": "2026-12-02T11:44:13.422Z",
+  "updatedAt": "2026-12-02T11:44:23.082Z",
   "problems": [
     {
       "frontendId": "42",
@@ -64,6 +64,26 @@
           "path": "0402-remove-k-digits/0402-remove-k-digits.java",
           "sha": "a17ff4d99ad5dceaa8be40a2edb1eeb2bf17335e",
           "lastSyncedAt": "2026-12-02T11:43:13.262Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "503",
+      "title": "Next Greater Element II",
+      "slug": "next-greater-element-ii",
+      "problemName": "0503-next-greater-element-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/next-greater-element-ii/",
+      "folderPath": "0503-next-greater-element-ii/",
+      "readmePath": "0503-next-greater-element-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0503-next-greater-element-ii.java",
+          "path": "0503-next-greater-element-ii/0503-next-greater-element-ii.java",
+          "sha": "341459902f95ed248968e7adec568443310c62dc",
+          "lastSyncedAt": "2026-12-02T11:44:23.082Z"
         }
       ]
     },
