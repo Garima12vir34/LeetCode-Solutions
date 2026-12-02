@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-02T12:43:31.016Z",
+  "updatedAt": "2026-12-02T12:43:39.136Z",
   "problems": [
     {
       "frontendId": "2",
@@ -243,7 +243,7 @@
           "filename": "0160-intersection-of-two-linked-lists.java",
           "path": "0160-intersection-of-two-linked-lists/0160-intersection-of-two-linked-lists.java",
           "sha": "9bd95ada58c253897d4eccbfdbb46acbf2552fdb",
-          "lastSyncedAt": "2026-12-02T12:16:08.198Z"
+          "lastSyncedAt": "2026-12-02T12:43:39.136Z"
         }
       ]
     },
