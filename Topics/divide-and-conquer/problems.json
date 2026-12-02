@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-12-02T13:36:34.412Z",
+  "updatedAt": "2026-12-02T13:44:37.292Z",
   "problems": [
     {
       "frontendId": "4",
@@ -63,7 +63,7 @@
           "filename": "0105-construct-binary-tree-from-preorder-and-inorder-traversal.java",
           "path": "0105-construct-binary-tree-from-preorder-and-inorder-traversal/0105-construct-binary-tree-from-preorder-and-inorder-traversal.java",
           "sha": "59b7d9ef37eb435a79c349c3e5b76f2ab901ef61",
-          "lastSyncedAt": "2026-12-02T12:50:33.675Z"
+          "lastSyncedAt": "2026-12-02T13:44:37.292Z"
         }
       ]
     },
