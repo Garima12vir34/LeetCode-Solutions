@@ -5,7 +5,7 @@
     "name": "Binary Tree",
     "tagId": "61057"
   },
-  "updatedAt": "2026-12-02T12:22:45.291Z",
+  "updatedAt": "2026-12-02T12:22:54.618Z",
   "problems": [
     {
       "frontendId": "94",
@@ -143,7 +143,7 @@
           "filename": "0105-construct-binary-tree-from-preorder-and-inorder-traversal.java",
           "path": "0105-construct-binary-tree-from-preorder-and-inorder-traversal/0105-construct-binary-tree-from-preorder-and-inorder-traversal.java",
           "sha": "59b7d9ef37eb435a79c349c3e5b76f2ab901ef61",
-          "lastSyncedAt": "2026-12-02T11:57:23.855Z"
+          "lastSyncedAt": "2026-12-02T12:22:54.618Z"
         }
       ]
     },
