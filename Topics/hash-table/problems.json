@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-02T11:51:08.705Z",
+  "updatedAt": "2026-12-02T11:51:26.531Z",
   "problems": [
     {
       "frontendId": "3",
@@ -124,6 +124,26 @@
           "path": "0160-intersection-of-two-linked-lists/0160-intersection-of-two-linked-lists.java",
           "sha": "9bd95ada58c253897d4eccbfdbb46acbf2552fdb",
           "lastSyncedAt": "2026-12-02T11:47:16.075Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "290",
+      "title": "Word Pattern",
+      "slug": "word-pattern",
+      "problemName": "0290-word-pattern",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/word-pattern/",
+      "folderPath": "0290-word-pattern/",
+      "readmePath": "0290-word-pattern/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0290-word-pattern.java",
+          "path": "0290-word-pattern/0290-word-pattern.java",
+          "sha": "d7a62858a43dad7ce69505ae7a20c02f8b9b34cc",
+          "lastSyncedAt": "2026-12-02T11:51:26.531Z"
         }
       ]
     },
