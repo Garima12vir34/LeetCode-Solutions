@@ -5,7 +5,7 @@
     "name": "Range Minimum/Maximum Query",
     "tagId": "122086"
   },
-  "updatedAt": "2026-12-02T11:38:28.175Z",
+  "updatedAt": "2026-12-02T12:10:00.305Z",
   "problems": [
     {
       "frontendId": "84",
@@ -23,7 +23,7 @@
           "filename": "0084-largest-rectangle-in-histogram.java",
           "path": "0084-largest-rectangle-in-histogram/0084-largest-rectangle-in-histogram.java",
           "sha": "6ada5f8ea141ee8428ee9747470839aae52fa6e4",
-          "lastSyncedAt": "2026-12-02T11:38:28.175Z"
+          "lastSyncedAt": "2026-12-02T12:10:00.305Z"
         }
       ]
     }
