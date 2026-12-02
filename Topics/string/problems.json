@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-02T12:19:52.967Z",
+  "updatedAt": "2026-12-02T12:19:59.616Z",
   "problems": [
     {
       "frontendId": "3",
@@ -203,7 +203,7 @@
           "filename": "0389-find-the-difference.java",
           "path": "0389-find-the-difference/0389-find-the-difference.java",
           "sha": "054f28be2289e81e241ec5de81b5fa29073f1221",
-          "lastSyncedAt": "2026-12-02T11:53:01.793Z"
+          "lastSyncedAt": "2026-12-02T12:19:59.616Z"
         }
       ]
     },
