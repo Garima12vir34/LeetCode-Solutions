@@ -113,6 +113,7 @@
 | ------- |
 | [0257-binary-tree-paths](https://github.com/Garima12vir34/LeetCode-Solutions/tree/master/0257-binary-tree-paths) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Garima12vir34/LeetCode-Solutions/tree/master/0662-maximum-width-of-binary-tree) |
+| [2236-root-equals-sum-of-children](https://github.com/Garima12vir34/LeetCode-Solutions/tree/master/2236-root-equals-sum-of-children) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -123,6 +124,7 @@
 | ------- |
 | [0257-binary-tree-paths](https://github.com/Garima12vir34/LeetCode-Solutions/tree/master/0257-binary-tree-paths) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Garima12vir34/LeetCode-Solutions/tree/master/0662-maximum-width-of-binary-tree) |
+| [2236-root-equals-sum-of-children](https://github.com/Garima12vir34/LeetCode-Solutions/tree/master/2236-root-equals-sum-of-children) |
 ## Breadth-First Search
 |  |
 | ------- |
