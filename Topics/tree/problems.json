@@ -5,7 +5,7 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-02T14:27:14.800Z",
+  "updatedAt": "2026-12-07T16:25:55.510Z",
   "problems": [
     {
       "frontendId": "94",
@@ -384,6 +384,26 @@
           "path": "0543-diameter-of-binary-tree/0543-diameter-of-binary-tree.java",
           "sha": "d4f13280ff3af6542e8b0f00948b7d44e46356af",
           "lastSyncedAt": "2026-12-02T13:44:00.932Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "863",
+      "title": "All Nodes Distance K in Binary Tree",
+      "slug": "all-nodes-distance-k-in-binary-tree",
+      "problemName": "0863-all-nodes-distance-k-in-binary-tree",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree/",
+      "folderPath": "0863-all-nodes-distance-k-in-binary-tree/",
+      "readmePath": "0863-all-nodes-distance-k-in-binary-tree/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0863-all-nodes-distance-k-in-binary-tree.java",
+          "path": "0863-all-nodes-distance-k-in-binary-tree/0863-all-nodes-distance-k-in-binary-tree.java",
+          "sha": "884ec1f9de8ad2d57a70515c9ee48e387ed41fd0",
+          "lastSyncedAt": "2026-12-07T16:25:55.510Z"
         }
       ]
     }
