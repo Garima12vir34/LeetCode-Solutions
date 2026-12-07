@@ -5,7 +5,7 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-07T18:28:59.940Z",
+  "updatedAt": "2026-12-07T18:29:06.250Z",
   "problems": [
     {
       "frontendId": "94",
@@ -423,7 +423,7 @@
           "filename": "2385-amount-of-time-for-binary-tree-to-be-infected.java",
           "path": "2385-amount-of-time-for-binary-tree-to-be-infected/2385-amount-of-time-for-binary-tree-to-be-infected.java",
           "sha": "95d3e4f12373d1d005175913fcb99eb8a4bfe974",
-          "lastSyncedAt": "2026-12-07T18:28:59.940Z"
+          "lastSyncedAt": "2026-12-07T18:29:06.250Z"
         }
       ]
     }
