@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-07T16:25:55.510Z",
+  "updatedAt": "2026-12-07T18:28:59.940Z",
   "problems": [
     {
       "frontendId": "100",
@@ -204,6 +204,26 @@
           "path": "0863-all-nodes-distance-k-in-binary-tree/0863-all-nodes-distance-k-in-binary-tree.java",
           "sha": "884ec1f9de8ad2d57a70515c9ee48e387ed41fd0",
           "lastSyncedAt": "2026-12-07T16:25:55.510Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2385",
+      "title": "Amount of Time for Binary Tree to Be Infected",
+      "slug": "amount-of-time-for-binary-tree-to-be-infected",
+      "problemName": "2385-amount-of-time-for-binary-tree-to-be-infected",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/amount-of-time-for-binary-tree-to-be-infected/",
+      "folderPath": "2385-amount-of-time-for-binary-tree-to-be-infected/",
+      "readmePath": "2385-amount-of-time-for-binary-tree-to-be-infected/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2385-amount-of-time-for-binary-tree-to-be-infected.java",
+          "path": "2385-amount-of-time-for-binary-tree-to-be-infected/2385-amount-of-time-for-binary-tree-to-be-infected.java",
+          "sha": "95d3e4f12373d1d005175913fcb99eb8a4bfe974",
+          "lastSyncedAt": "2026-12-07T18:28:59.940Z"
         }
       ]
     }
