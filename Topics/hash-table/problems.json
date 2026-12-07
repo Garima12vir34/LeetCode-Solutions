@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-07T16:25:55.510Z",
+  "updatedAt": "2026-12-07T18:28:59.940Z",
   "problems": [
     {
       "frontendId": "1",
@@ -564,6 +564,26 @@
           "path": "1394-find-lucky-integer-in-an-array/1394-find-lucky-integer-in-an-array.java",
           "sha": "c81595136764209527d14c899a4c6987a33938a6",
           "lastSyncedAt": "2026-12-02T13:41:45.550Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2385",
+      "title": "Amount of Time for Binary Tree to Be Infected",
+      "slug": "amount-of-time-for-binary-tree-to-be-infected",
+      "problemName": "2385-amount-of-time-for-binary-tree-to-be-infected",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/amount-of-time-for-binary-tree-to-be-infected/",
+      "folderPath": "2385-amount-of-time-for-binary-tree-to-be-infected/",
+      "readmePath": "2385-amount-of-time-for-binary-tree-to-be-infected/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2385-amount-of-time-for-binary-tree-to-be-infected.java",
+          "path": "2385-amount-of-time-for-binary-tree-to-be-infected/2385-amount-of-time-for-binary-tree-to-be-infected.java",
+          "sha": "95d3e4f12373d1d005175913fcb99eb8a4bfe974",
+          "lastSyncedAt": "2026-12-07T18:28:59.940Z"
         }
       ]
     }
