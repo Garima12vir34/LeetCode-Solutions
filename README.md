@@ -6,7 +6,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 123 | 50 | 64 | 9 |
+| 124 | 50 | 65 | 9 |
 
 ## Activity
 
@@ -29,32 +29,32 @@
 | 2026-09-23 | 3 |
 | 2026-12-02 | 2 |
 | 2026-12-07 | 2 |
-| 2026-12-09 | 1 |
+| 2026-12-09 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 61 | 50% |
-| Hash Table | 29 | 24% |
+| Array | 62 | 50% |
+| Hash Table | 30 | 24% |
 | Linked List | 25 | 20% |
-| Binary Tree | 22 | 18% |
+| Binary Tree | 23 | 19% |
+| Tree | 23 | 19% |
 | Stack | 22 | 18% |
-| Tree | 22 | 18% |
 | Binary Search | 21 | 17% |
 | Depth-First Search | 19 | 15% |
 | Two Pointers | 16 | 13% |
-| String | 13 | 11% |
+| String | 13 | 10% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 61 |
+| [Array](Topics/array/) | 62 |
 | [Backtracking](Topics/backtracking/) | 7 |
 | [Binary Lifting](Topics/binary-lifting/) | 1 |
 | [Binary Search](Topics/binary-search/) | 21 |
-| [Binary Tree](Topics/binary-tree/) | 22 |
+| [Binary Tree](Topics/binary-tree/) | 23 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 4 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 11 |
@@ -64,14 +64,14 @@
 | [Data Stream](Topics/data-stream/) | 2 |
 | [Depth-First Search](Topics/depth-first-search/) | 19 |
 | [Design](Topics/design/) | 8 |
-| [Divide and Conquer](Topics/divide-and-conquer/) | 4 |
+| [Divide and Conquer](Topics/divide-and-conquer/) | 5 |
 | [Doubly-Linked List](Topics/doubly-linked-list/) | 2 |
 | [DP on Trees](Topics/dp-on-trees/) | 2 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 6 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 2 |
 | [Greedy](Topics/greedy/) | 3 |
 | [Hash Function](Topics/hash-function/) | 1 |
-| [Hash Table](Topics/hash-table/) | 29 |
+| [Hash Table](Topics/hash-table/) | 30 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 1 |
 | [Linked List](Topics/linked-list/) | 25 |
 | [Lowest Common Ancestor](Topics/lowest-common-ancestor/) | 1 |
@@ -93,7 +93,7 @@
 | [Stack](Topics/stack/) | 22 |
 | [String](Topics/string/) | 13 |
 | [Tournament Sort](Topics/tournament-sort/) | 1 |
-| [Tree](Topics/tree/) | 22 |
+| [Tree](Topics/tree/) | 23 |
 | [Two Pointers](Topics/two-pointers/) | 16 |
 | [Union-Find](Topics/union-find/) | 1 |
 <!---LeetHub Summary End-->
