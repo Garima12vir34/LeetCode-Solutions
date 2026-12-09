@@ -6,17 +6,16 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 121 | 50 | 62 | 9 |
+| 123 | 50 | 64 | 9 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 16 days | 62 |
+| 1 days | 16 days | 63 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-06-23 | 2 |
 | 2026-06-24 | 2 |
 | 2026-06-25 | 3 |
 | 2026-06-26 | 2 |
@@ -29,20 +28,21 @@
 | 2026-09-20 | 1 |
 | 2026-09-23 | 3 |
 | 2026-12-02 | 2 |
-| 2026-12-07 | 1 |
+| 2026-12-07 | 2 |
+| 2026-12-09 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 61 | 50% |
-| Hash Table | 28 | 23% |
-| Linked List | 25 | 21% |
+| Hash Table | 29 | 24% |
+| Linked List | 25 | 20% |
+| Binary Tree | 22 | 18% |
 | Stack | 22 | 18% |
-| Binary Search | 20 | 17% |
-| Binary Tree | 20 | 17% |
-| Tree | 20 | 17% |
-| Depth-First Search | 18 | 15% |
+| Tree | 22 | 18% |
+| Binary Search | 21 | 17% |
+| Depth-First Search | 19 | 15% |
 | Two Pointers | 16 | 13% |
 | String | 13 | 11% |
 
@@ -53,16 +53,16 @@
 | [Array](Topics/array/) | 61 |
 | [Backtracking](Topics/backtracking/) | 7 |
 | [Binary Lifting](Topics/binary-lifting/) | 1 |
-| [Binary Search](Topics/binary-search/) | 20 |
-| [Binary Tree](Topics/binary-tree/) | 20 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 3 |
+| [Binary Search](Topics/binary-search/) | 21 |
+| [Binary Tree](Topics/binary-tree/) | 22 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 4 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
-| [Breadth-First Search](Topics/breadth-first-search/) | 10 |
+| [Breadth-First Search](Topics/breadth-first-search/) | 11 |
 | [Bubble Sort](Topics/bubble-sort/) | 2 |
 | [Counting](Topics/counting/) | 3 |
 | [Counting Sort](Topics/counting-sort/) | 1 |
 | [Data Stream](Topics/data-stream/) | 2 |
-| [Depth-First Search](Topics/depth-first-search/) | 18 |
+| [Depth-First Search](Topics/depth-first-search/) | 19 |
 | [Design](Topics/design/) | 8 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 4 |
 | [Doubly-Linked List](Topics/doubly-linked-list/) | 2 |
@@ -71,7 +71,7 @@
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 2 |
 | [Greedy](Topics/greedy/) | 3 |
 | [Hash Function](Topics/hash-function/) | 1 |
-| [Hash Table](Topics/hash-table/) | 28 |
+| [Hash Table](Topics/hash-table/) | 29 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 1 |
 | [Linked List](Topics/linked-list/) | 25 |
 | [Lowest Common Ancestor](Topics/lowest-common-ancestor/) | 1 |
@@ -93,7 +93,7 @@
 | [Stack](Topics/stack/) | 22 |
 | [String](Topics/string/) | 13 |
 | [Tournament Sort](Topics/tournament-sort/) | 1 |
-| [Tree](Topics/tree/) | 20 |
+| [Tree](Topics/tree/) | 22 |
 | [Two Pointers](Topics/two-pointers/) | 16 |
 | [Union-Find](Topics/union-find/) | 1 |
 <!---LeetHub Summary End-->
