@@ -5,7 +5,7 @@
     "name": "Binary Tree",
     "tagId": "61057"
   },
-  "updatedAt": "2026-12-07T18:29:06.250Z",
+  "updatedAt": "2026-12-09T11:11:57.813Z",
   "problems": [
     {
       "frontendId": "94",
@@ -304,6 +304,26 @@
           "path": "0199-binary-tree-right-side-view/0199-binary-tree-right-side-view.java",
           "sha": "8fc49f49afaab783cd88ee2434a1bacc413f57f7",
           "lastSyncedAt": "2026-12-02T13:51:37.989Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "222",
+      "title": "Count Complete Tree Nodes",
+      "slug": "count-complete-tree-nodes",
+      "problemName": "0222-count-complete-tree-nodes",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-complete-tree-nodes/",
+      "folderPath": "0222-count-complete-tree-nodes/",
+      "readmePath": "0222-count-complete-tree-nodes/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0222-count-complete-tree-nodes.java",
+          "path": "0222-count-complete-tree-nodes/0222-count-complete-tree-nodes.java",
+          "sha": "113d40455edae37c24a21cdfcca5784ef399b96c",
+          "lastSyncedAt": "2026-12-09T11:11:57.813Z"
         }
       ]
     },
