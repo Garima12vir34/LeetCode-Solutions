@@ -122,6 +122,7 @@
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Garima12vir34/LeetCode-Solutions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [2236-root-equals-sum-of-children](https://github.com/Garima12vir34/LeetCode-Solutions/tree/master/2236-root-equals-sum-of-children) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/Garima12vir34/LeetCode-Solutions/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
+| [2476-closest-nodes-queries-in-a-binary-search-tree](https://github.com/Garima12vir34/LeetCode-Solutions/tree/master/2476-closest-nodes-queries-in-a-binary-search-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -130,6 +131,7 @@
 | [0662-maximum-width-of-binary-tree](https://github.com/Garima12vir34/LeetCode-Solutions/tree/master/0662-maximum-width-of-binary-tree) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Garima12vir34/LeetCode-Solutions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/Garima12vir34/LeetCode-Solutions/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
+| [2476-closest-nodes-queries-in-a-binary-search-tree](https://github.com/Garima12vir34/LeetCode-Solutions/tree/master/2476-closest-nodes-queries-in-a-binary-search-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -142,6 +144,7 @@
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Garima12vir34/LeetCode-Solutions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [2236-root-equals-sum-of-children](https://github.com/Garima12vir34/LeetCode-Solutions/tree/master/2236-root-equals-sum-of-children) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/Garima12vir34/LeetCode-Solutions/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
+| [2476-closest-nodes-queries-in-a-binary-search-tree](https://github.com/Garima12vir34/LeetCode-Solutions/tree/master/2476-closest-nodes-queries-in-a-binary-search-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -159,6 +162,7 @@
 |  |
 | ------- |
 | [0222-count-complete-tree-nodes](https://github.com/Garima12vir34/LeetCode-Solutions/tree/master/0222-count-complete-tree-nodes) |
+| [2476-closest-nodes-queries-in-a-binary-search-tree](https://github.com/Garima12vir34/LeetCode-Solutions/tree/master/2476-closest-nodes-queries-in-a-binary-search-tree) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -167,6 +171,7 @@
 |  |
 | ------- |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Garima12vir34/LeetCode-Solutions/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [2476-closest-nodes-queries-in-a-binary-search-tree](https://github.com/Garima12vir34/LeetCode-Solutions/tree/master/2476-closest-nodes-queries-in-a-binary-search-tree) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -179,4 +184,5 @@
 |  |
 | ------- |
 | [0700-search-in-a-binary-search-tree](https://github.com/Garima12vir34/LeetCode-Solutions/tree/master/0700-search-in-a-binary-search-tree) |
+| [2476-closest-nodes-queries-in-a-binary-search-tree](https://github.com/Garima12vir34/LeetCode-Solutions/tree/master/2476-closest-nodes-queries-in-a-binary-search-tree) |
 <!---LeetCode Topics End-->
