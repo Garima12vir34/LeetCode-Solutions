@@ -5,7 +5,7 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-09T13:08:16.080Z",
+  "updatedAt": "2026-12-11T16:33:11.513Z",
   "problems": [
     {
       "frontendId": "94",
@@ -424,6 +424,26 @@
           "path": "0543-diameter-of-binary-tree/0543-diameter-of-binary-tree.java",
           "sha": "d4f13280ff3af6542e8b0f00948b7d44e46356af",
           "lastSyncedAt": "2026-12-02T13:44:00.932Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "700",
+      "title": "Search in a Binary Search Tree",
+      "slug": "search-in-a-binary-search-tree",
+      "problemName": "0700-search-in-a-binary-search-tree",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/search-in-a-binary-search-tree/",
+      "folderPath": "0700-search-in-a-binary-search-tree/",
+      "readmePath": "0700-search-in-a-binary-search-tree/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0700-search-in-a-binary-search-tree.java",
+          "path": "0700-search-in-a-binary-search-tree/0700-search-in-a-binary-search-tree.java",
+          "sha": "8dd40d0f4f69cb03fcd052b55075b8eb618679ec",
+          "lastSyncedAt": "2026-12-11T16:33:11.513Z"
         }
       ]
     },
