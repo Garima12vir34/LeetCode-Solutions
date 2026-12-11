@@ -6,17 +6,16 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 124 | 50 | 65 | 9 |
+| 125 | 51 | 65 | 9 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 16 days | 63 |
+| 1 days | 16 days | 64 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-06-24 | 2 |
 | 2026-06-25 | 3 |
 | 2026-06-26 | 2 |
 | 2026-07-01 | 1 |
@@ -30,6 +29,7 @@
 | 2026-12-02 | 2 |
 | 2026-12-07 | 2 |
 | 2026-12-09 | 2 |
+| 2026-12-11 | 1 |
 
 ## Top Tags
 
@@ -38,8 +38,8 @@
 | Array | 62 | 50% |
 | Hash Table | 30 | 24% |
 | Linked List | 25 | 20% |
-| Binary Tree | 23 | 19% |
-| Tree | 23 | 19% |
+| Binary Tree | 24 | 19% |
+| Tree | 24 | 19% |
 | Stack | 22 | 18% |
 | Binary Search | 21 | 17% |
 | Depth-First Search | 19 | 15% |
@@ -54,7 +54,8 @@
 | [Backtracking](Topics/backtracking/) | 7 |
 | [Binary Lifting](Topics/binary-lifting/) | 1 |
 | [Binary Search](Topics/binary-search/) | 21 |
-| [Binary Tree](Topics/binary-tree/) | 23 |
+| [Binary Search Tree](Topics/binary-search-tree/) | 1 |
+| [Binary Tree](Topics/binary-tree/) | 24 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 4 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 11 |
@@ -93,7 +94,7 @@
 | [Stack](Topics/stack/) | 22 |
 | [String](Topics/string/) | 13 |
 | [Tournament Sort](Topics/tournament-sort/) | 1 |
-| [Tree](Topics/tree/) | 23 |
+| [Tree](Topics/tree/) | 24 |
 | [Two Pointers](Topics/two-pointers/) | 16 |
 | [Union-Find](Topics/union-find/) | 1 |
 <!---LeetHub Summary End-->
