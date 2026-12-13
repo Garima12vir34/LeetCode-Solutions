@@ -5,7 +5,7 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-13T10:45:59.938Z",
+  "updatedAt": "2026-12-13T10:46:42.830Z",
   "problems": [
     {
       "frontendId": "94",
@@ -404,6 +404,26 @@
           "path": "0257-binary-tree-paths/0257-binary-tree-paths.java",
           "sha": "069767d89146dea66215c3f2e84eefaab1141c69",
           "lastSyncedAt": "2026-12-02T14:27:14.800Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "530",
+      "title": "Minimum Absolute Difference in BST",
+      "slug": "minimum-absolute-difference-in-bst",
+      "problemName": "0530-minimum-absolute-difference-in-bst",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-absolute-difference-in-bst/",
+      "folderPath": "0530-minimum-absolute-difference-in-bst/",
+      "readmePath": "0530-minimum-absolute-difference-in-bst/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0530-minimum-absolute-difference-in-bst.java",
+          "path": "0530-minimum-absolute-difference-in-bst/0530-minimum-absolute-difference-in-bst.java",
+          "sha": "519a3bed9a3ee12d0bd1cd555f7e42dd654cdfc9",
+          "lastSyncedAt": "2026-12-13T10:46:42.830Z"
         }
       ]
     },
