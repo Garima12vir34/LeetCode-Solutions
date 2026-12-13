@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-07T18:29:06.250Z",
+  "updatedAt": "2026-12-13T10:45:59.938Z",
   "problems": [
     {
       "frontendId": "94",
@@ -344,6 +344,26 @@
           "path": "0543-diameter-of-binary-tree/0543-diameter-of-binary-tree.java",
           "sha": "d4f13280ff3af6542e8b0f00948b7d44e46356af",
           "lastSyncedAt": "2026-12-02T13:44:00.932Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "783",
+      "title": "Minimum Distance Between BST Nodes",
+      "slug": "minimum-distance-between-bst-nodes",
+      "problemName": "0783-minimum-distance-between-bst-nodes",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-distance-between-bst-nodes/",
+      "folderPath": "0783-minimum-distance-between-bst-nodes/",
+      "readmePath": "0783-minimum-distance-between-bst-nodes/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0783-minimum-distance-between-bst-nodes.java",
+          "path": "0783-minimum-distance-between-bst-nodes/0783-minimum-distance-between-bst-nodes.java",
+          "sha": "29c69eb9d198a22e4e2e7baa6ea88941df02ee8b",
+          "lastSyncedAt": "2026-12-13T10:45:59.938Z"
         }
       ]
     },
